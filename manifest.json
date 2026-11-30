@@ -1,0 +1,92 @@
+{
+  "id": "/digaf-dire-dawa-credit-escalation-hub/",
+  "name": "Digaf Dire Dawa Daily Credit & Escalation Hub",
+  "short_name": "Digaf Dire Dawa",
+  "description": "4-tier daily credit reporting, escalation workflow, eligibility & overdue risk tools, and Admin GPS field monitoring for Digaf Microfinance Dire Dawa Branch — Access Beyond Limit.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#4c1d95",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "finance",
+    "business",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Daily Credit & Escalation",
+      "short_name": "Daily Report",
+      "description": "Log or review daily credit entries and 4-tier escalations",
+      "url": "./index.html#pipeline",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Field GPS & Geofence",
+      "short_name": "GPS Control",
+      "description": "Check Dire Dawa geofence status and field officer GPS pings",
+      "url": "./index.html#gps-control",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Eligibility & Overdue Risk",
+      "short_name": "Risk & Sizing",
+      "description": "Check product eligibility and follow up overdue accounts",
+      "url": "./index.html#risk-tools",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
